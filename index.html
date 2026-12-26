@@ -2,8 +2,20 @@
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FORMA — Кухні за індивідуальними розмірами · Онлайн-кошторис</title>
+<title>Калькулятор вартості кухні за індивідуальними розмірами | FORMA</title>
+<meta name="description" content="Онлайн-калькулятор вартості кухні на замовлення за 5 кроків. Миттєвий кошторис під ваші розміри без дзвінків і безкоштовний замір у Telegram — FORMA.">
+<meta name="theme-color" content="#F5F1EA">
+
+<!-- Фавікон (inline SVG — замініть на /favicon.svg, якщо збережете окремим файлом) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233F2E23'/%3E%3Cpath fill='%23F5F1EA' d='M18 15h27v6.5H25v8h13v5.5H25V49h-7V15z'/%3E%3Crect x='38' y='42' width='7' height='7' rx='1.5' fill='%23B58152'/%3E%3C/svg%3E">
+
+<!-- Красиве прев'ю при шерингу в Telegram / соцмережах -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="FORMA — Онлайн-розрахунок вартості кухні">
+<meta property="og:description" content="5 простих кроків — і ви одразу бачите орієнтовний кошторис під ваші розміри без дзвінків.">
+<meta property="og:image" content="https://res.cloudinary.com/q4yua05y/image/upload/v1798308843/kitchen-hero.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -145,9 +157,9 @@
     inset: 0;
     background: linear-gradient(
       180deg,
-      rgba(26, 20, 16, 0.38) 0%,
-      rgba(26, 20, 16, 0.48) 55%,
-      rgba(26, 20, 16, 0.62) 100%
+      rgba(26, 20, 16, 0.18) 0%,
+      rgba(26, 20, 16, 0.58) 55%,
+      rgba(26, 20, 16, 0.78) 100%
     );
   }
   .hero-content {
@@ -200,11 +212,11 @@
     margin-top: 6px;
     padding: 16px 34px;
     border-radius: 999px;
-    background: rgba(45, 34, 27, 0.72);
+    background: #F0DFC8;
     border: 1px solid rgba(250, 247, 242, 0.35);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    color: #FAF7F2;
+    color:var(--espresso);
     font-size: 11px;
     font-weight: 500;
     letter-spacing: 0.18em;
@@ -215,6 +227,7 @@
   .hero-cta:hover {
     background: var(--espresso);
     border-color: rgba(250, 247, 242, 0.65);
+    color: #F0DFC8;
     transform: translateY(-2px);
   }
 
@@ -1082,9 +1095,9 @@
     <div class="wrap header-in">
       <a href="#" class="brand">FORMA</a>
       <nav class="nav">
-        <a href="#styles">Естетика</a>
+        <a href="#styles">Напрямки</a>
         <a href="#calculator">Калькулятор</a>
-        <a href="#before-after">Було / Стало</a>
+        <a href="#before-after">Проекти</a>
       </nav>
       <a href="https://t.me/OzkaraM" target="_blank" rel="noopener" class="btn-espresso">Telegram →</a>
     </div>
@@ -1096,7 +1109,7 @@
       <div class="hero-frame">
         <img
           class="hero-bg"
-          src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=1800&auto=format&fit=crop"
+          src="https://res.cloudinary.com/q4yua05y/image/upload/v1798308843/kitchen-hero.webp"
           alt="Сучасна кухня за індивідуальними розмірами"
         >
         <div class="hero-scrim"></div>
@@ -1104,7 +1117,7 @@
           <span class="hero-tag">Безкоштовний кошторис · без дзвінків</span>
           <h1 class="hero-h1">Кухні, що тримають <em>ритм дому</em></h1>
           <p class="hero-sub">
-            Розрахуйте орієнтовну вартість кухні під ваші розміри за 60 секунд та отримайте візуальний орієнтир інтер'єру одразу на екрані.
+            Розрахуйте орієнтовну вартість кухні під ваші розміри та отримайте візуальний орієнтир інтер'єру одразу на екрані.
           </p>
           <a href="#calculator" class="hero-cta">Розрахувати вартість →</a>
         </div>
@@ -1125,25 +1138,25 @@
         <div class="strip-grid">
           <a href="#calculator" class="style-card">
             <div class="style-img-wrap">
-              <img src="https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?q=80&w=900&auto=format&fit=crop" alt="Світлий мінімалізм">
+              <img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798310508/light-emal.webp" alt="Світлий мінімалізм">
             </div>
             <div class="style-cap"><b>Світла емаль</b><span>01</span></div>
           </a>
           <a href="#calculator" class="style-card">
             <div class="style-img-wrap">
-              <img src="https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=900&auto=format&fit=crop" alt="Тепле дерево та мармур">
+              <img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798310508/wood-stone.webp" alt="Тепле дерево та мармур">
             </div>
-            <div class="style-cap"><b>Шпон і камінь</b><span>02</span></div>
+            <div class="style-cap"><b>Дерево і камінь</b><span>02</span></div>
           </a>
           <a href="#calculator" class="style-card">
             <div class="style-img-wrap">
-              <img src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?q=80&w=900&auto=format&fit=crop" alt="Сучасна класика">
+              <img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798310507/island.webp" alt="Сучасна класика">
             </div>
             <div class="style-cap"><b>Острівні форми</b><span>03</span></div>
           </a>
           <a href="#calculator" class="style-card">
             <div class="style-img-wrap">
-              <img src="https://images.unsplash.com/photo-1730135875725-82292ebccc1c?q=80&w=900&auto=format&fit=crop" alt="Темний контраст">
+              <img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798310507/dark-modern.webp" alt="Темний контраст">
             </div>
             <div class="style-cap"><b>Темний модерн</b><span>04</span></div>
           </a>
@@ -1156,7 +1169,7 @@
   <section class="sec-calc" id="calculator">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Інтерактивний конфігуратор</span>
+        <span class="eyebrow">Інтерактивний калькулятор</span>
         <h2>Онлайн-розрахунок вартості</h2>
         <p>5 послідовних кроків — у фіналі ви отримаєте кошторис та підібраний приклад кухні.</p>
       </div>
@@ -1218,22 +1231,22 @@
               <p class="q-hint">Натисніть на фактуру, щоб перейти далі</p>
               <div class="photo-opts">
                 <button class="p-opt" data-k="mat" data-v="pvc">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?q=80&w=600&auto=format&fit=crop" alt="Плівка ПВХ"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798311402/pvh.webp" alt="Плівка ПВХ"></div>
                   <strong>Плівка ПВХ</strong>
                   <small>Практичний бюджетний варіант</small>
                 </button>
                 <button class="p-opt" data-k="mat" data-v="enamel">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?q=80&w=600&auto=format&fit=crop" alt="Емаль"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798311401/emal.webp" alt="Емаль"></div>
                   <strong>Емаль</strong>
                   <small>Безшовне матове покриття</small>
                 </button>
                 <button class="p-opt" data-k="mat" data-v="mdf">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=600&auto=format&fit=crop" alt="МДФ шпон"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798311402/mdf.webp" alt="МДФ шпон"></div>
                   <strong>МДФ шпон</strong>
                   <small>Натуральна текстура дерева</small>
                 </button>
                 <button class="p-opt" data-k="mat" data-v="wood">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1730135875725-82292ebccc1c?q=80&w=600&auto=format&fit=crop" alt="Масив дерева"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798311401/wood.webp" alt="Масив дерева"></div>
                   <strong>Масив дерева</strong>
                   <small>Преміальна порода на десятиліття</small>
                 </button>
@@ -1272,17 +1285,17 @@
               <p class="q-hint">На основі цього вибору ми покажемо приклад кухні поруч із вашим кошторисом</p>
               <div class="photo-opts cols-3">
                 <button class="p-opt" data-k="mood" data-v="light">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=700&auto=format&fit=crop" alt="Світлий інтер'єр"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798312963/light-style.webp" alt="Світлий інтер'єр"></div>
                   <strong>Світла гармонія</strong>
                   <small>Молочні фасади, мармур, легкість</small>
                 </button>
                 <button class="p-opt" data-k="mood" data-v="warm">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1768413292488-221264f5f2fa?q=80&w=700&auto=format&fit=crop" alt="Тепле дерево"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798312962/wood-style.webp" alt="Тепле дерево"></div>
                   <strong>Дерево та камінь</strong>
                   <small>Теплий дуб, м'яка LED-підсвітка</small>
                 </button>
                 <button class="p-opt" data-k="mood" data-v="dark">
-                  <div class="p-opt-img"><img src="https://images.unsplash.com/photo-1738748444653-2fb1388aef1a?q=80&w=700&auto=format&fit=crop" alt="Темний контраст"></div>
+                  <div class="p-opt-img"><img src="https://res.cloudinary.com/q4yua05y/image/upload/v1798312960/dark-style.webp" alt="Темний контраст"></div>
                   <strong>Темний акцент</strong>
                   <small>Графіт, глибокі текстури, контраст</small>
                 </button>
@@ -1305,7 +1318,7 @@
           <!-- Left: Matched Kitchen Photo -->
           <div class="res-visual">
             <div class="res-photo-box">
-              <img id="resPhoto" src="https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=1400&auto=format&fit=crop" alt="Приклад кухні під ваш розрахунок">
+              <img id="resPhoto" src="https://res.cloudinary.com/q4yua05y/image/upload/v1798314076/light-%D0%B3-%D0%BF.webp" alt="Приклад кухні під ваш розрахунок">
               <div class="res-badges">
                 <span class="res-badge" id="badgeForm">Г-подібна</span>
                 <span class="res-badge" id="badgeLen">3,6 пм</span>
@@ -1364,16 +1377,16 @@
   <section class="sec-ba" id="before-after">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow">Реалізовані трансформації</span>
+        <span class="eyebrow">Реалізовані Проекти</span>
         <h2>Було / Стало</h2>
         <p>Потягніть повзунок ліворуч або праворуч, щоб порівняти чорнове приміщення і готовий результат із чесним бюджетом.</p>
       </div>
 
       <div class="ba-layout">
         <div class="ba-viewer" id="baViewer">
-          <img class="ba-img" id="baAfterImg" src="https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=1400&auto=format&fit=crop" alt="Після реалізації">
+          <img class="ba-img" id="baAfterImg" src="https://res.cloudinary.com/q4yua05y/image/upload/v1798315030/after-1.webp" alt="Після реалізації">
           <div class="ba-before-wrap" id="baBeforeWrap">
-            <img id="baBeforeImg" src="https://images.unsplash.com/photo-1731871688430-a3e509d9227e?q=80&w=1400&auto=format&fit=crop" alt="До ремонту">
+            <img id="baBeforeImg" src="https://res.cloudinary.com/q4yua05y/image/upload/v1798315029/before-1.webp" alt="До ремонту">
           </div>
           <span class="ba-pill l">Було</span>
           <span class="ba-pill r">Стало</span>
@@ -1510,10 +1523,10 @@
   };
 
   const PHOTOS = {
-    light: 'https://images.unsplash.com/photo-1588854337221-4cf9fa96059c?q=80&w=1400&auto=format&fit=crop',
-    warm: 'https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=1400&auto=format&fit=crop',
-    dark: 'https://images.unsplash.com/photo-1730135875725-82292ebccc1c?q=80&w=1400&auto=format&fit=crop',
-    island: 'https://images.unsplash.com/photo-1502005097973-6a7082348e28?q=80&w=1400&auto=format&fit=crop'
+    light: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798314076/light-%D0%B3-%D0%BF.webp',
+    warm: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798314074/stone-wood.webp',
+    dark: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798314072/dark-stone.webp',
+    island: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798314071/light-island.webp'
   };
 
   const fmt = n => n.toLocaleString('uk-UA');
@@ -1614,8 +1627,8 @@
       mat: 'МДФ шпон дуба + кварц',
       term: '32 робочих дні',
       price: '94 500 ₴',
-      before: 'https://images.unsplash.com/photo-1731871688430-a3e509d9227e?q=80&w=1400&auto=format&fit=crop',
-      after: 'https://images.unsplash.com/photo-1765371515651-faa86f08f0ae?q=80&w=1400&auto=format&fit=crop'
+      before: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315029/before-1.webp',
+      after: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315030/after-1.webp'
     },
     {
       title: 'ЖК «Варшавський» · Світла емаль',
@@ -1623,8 +1636,8 @@
       mat: 'Матова емаль + HPL',
       term: '26 робочих днів',
       price: '56 800 ₴',
-      before: 'https://images.unsplash.com/photo-1632143698219-09f03a4f957d?q=80&w=1400&auto=format&fit=crop',
-      after: 'https://images.unsplash.com/photo-1588854337236-6889d631faa8?q=80&w=1400&auto=format&fit=crop'
+      before: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315025/before-2.webp',
+      after: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315026/after-2.webp'
     },
     {
       title: 'Приватний будинок · Кухня з островом',
@@ -1632,8 +1645,8 @@
       mat: 'Шпон + акриловий камінь',
       term: '38 робочих днів',
       price: '164 000 ₴',
-      before: 'https://images.unsplash.com/photo-1768321901705-e7879c7b9542?q=80&w=1400&auto=format&fit=crop',
-      after: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=1400&auto=format&fit=crop'
+      before: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315022/before-3.webp',
+      after: 'https://res.cloudinary.com/q4yua05y/image/upload/v1798315023/after-3.webp'
     }
   ];
 
